@@ -1,0 +1,2 @@
+{"type":"analytics.appRunning.v1","msg":{"ts":1741158417603,"t_since_start":5100405433,"duration":5099,"local_time_offset":28800000}}
+(1){"type":"analytics.appStop.v1","msg":{"ts":1741158417604,"t_since_start":5100406359}}
